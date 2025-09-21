@@ -1,0 +1,38 @@
+body{
+    background-image: linear-gradient(90deg, rgba(169,165,243,1) 20%, rgba(217,217,238,1) 50%, rgba(120,234,241,1) 80%);
+}
+.titel_reg{
+    font-size: 60px;
+    font-style:italic;
+}
+.input_backgraund{
+    border-radius: 3px;
+    border-style:dotted ;
+    position: absolute;
+    top: 125px;
+    right: 575px;
+    width: 350px;
+    height: 350px;
+}
+.input{
+   text-align: center; 
+    gap: 100px;
+    position: absolute;
+    top: 150px;
+    right: 600px;
+    
+}
+#forms:hover{
+    transform: scale(1.07); 
+    color: rgb(0, 68, 178);
+}
+.button{
+    border-style: dashed;
+    border-radius: 10px;
+   font-size: 25px;
+}
+.button:hover{
+color: blue;
+background-color: rgb(51, 147, 212);
+transform: scale(1.1);
+}
